@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Moonstone Studio &amp; Salon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+<nav>
+<strong>MOONSTONE</strong>
+<button data-go="home">Home</button>
+<button data-go="services">Services</button>
+<button data-go="packages">Packages</button>
+<button data-go="classes">Classes</button>
+<button data-go="book">Book</button>
+</nav>
+
+<main>
+
+<!-- HOME PAGE -->
+
+<div class="page on" id="home">
+
+<div class="aura">
+
+<section class="hero">
+
+<div>
+<h1>Where every visit is a ritual</h1>
+<p>Beauty with intention, elegance with care. Mylapore, Chennai.</p>
+<button class="btn" data-go="book">Book appointment</button>
+</div>
+
+<div class="arch" id="stage"></div>
+
+</section>
+
+</div>
+
+<section>
+
+<h2>Our offerings</h2>
+
+<div class="row3">
+
+<button class="tile" data-go="services" data-cat="Skin">
+<h3>Skin</h3>
+Facials and glow care
+</button>
+
+<button class="tile" data-go="services" data-cat="Nails">
+<h3>Nails</h3>
+Art and extensions
+</button>
+
+<button class="tile" data-go="services" data-cat="Spa">
+<h3>Spa</h3>
+Waxing and massage
+</button>
+
+<button class="tile dark" data-go="services" data-cat="Bridal">
+<h3>Bridal</h3>
+Your wedding look
+</button>
+
+</div>
+</section>
+
+<div class="band">
+
+<section>
+
+<h2>Words that glow</h2>
+
+<p>
+“I booked the Moonstone Luxe package for my anniversary and it was pure luxury. Every staff member was warm, skilled and attentive. This is my forever salon.”
+<br>Hepsi
+</p>
+
+<br>
+
+<p>
+“They did my entire bridal look and I looked like a dream. The team was so professional and patient. I will recommend Moonstone to every bride I know!”
+<br>Jashvanti
+</p>
+
+<br>
+
+<p>
+“Moonstone completely transformed my hair. The balayage came out exactly as I envisioned — warm, natural and absolutely stunning. I've never had so many compliments!”
+<br>Divya
+</p>
+
+</section>
+
+</div>
+
+<section style="text-align:center">
+
+<h2>Our story</h2>
+
+<p>
+A sanctuary where beauty rituals become experiences, with cruelty-free luxury products and personal consultations.
+</p>
+
+<p>800+ happy clients, 12+ stylists, 50+ services, 8 years</p>
+
+</section>
+
+</div>
+
+
+<!-- SERVICES PAGE -->
+
+<div class="page" id="services">
+
+<div class="aura">
+
+<section>
+
+<h2>The service menu</h2>
+
+<div class="tabs"></div>
+
+<p style="text-align:center">
+Tap a service to book it.
+</p>
+
+<div class="menu" id="list"></div>
+
+</section>
+
+</div>
+
+</div>
+
+
+<!-- PACKAGES PAGE -->
+
+<div class="page" id="packages">
+
+<section>
+
+<h2>Choose your ritual</h2>
+
+<div class="row3">
+
+<button class="tile" data-go="book" data-pick="Glow Starter">
+
+<h3>Glow Starter</h3>
+
+Basic facial, eyebrow shaping and threading
+
+<b>₹1,999</b>
+
+</button>
+
+<button class="tile dark" data-go="book" data-pick="Moonstone Luxe">
+
+<h3>Moonstone Luxe</h3>
+
+Most popular: gold facial and head massage
+
+<b>₹3,799</b>
+
+</button>
+
+<button class="tile" data-go="book" data-pick="Celestial Bride">
+
+<h3>Celestial Bride</h3>
+
+Makeup, hair, nail art and saree draping
+
+<b>₹15,000</b>
+
+</button>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- CLASSES PAGE -->
+
+<div class="page" id="classes">
+
+<section>
+
+<h2>Learn with us</h2>
+
+<form data-t="Class registration">
+
+<label>
+Name
+<input name="Name" required>
+</label>
+
+<label>
+Phone
+<input name="Phone" type="tel" required>
+</label>
+
+<label>
+Email
+<input name="Email" type="email" required>
+</label>
+
+<label>
+Age
+<input name="Age" type="number" min="14" max="80" required>
+</label>
+
+<label>
+Course
+
+<select name="Course">
+<option>Professional Makeup</option>
+<option>Self-Makeup Workshop</option>
+<option>Nail Art &amp; Extensions</option>
+<option>Hair Styling</option>
+<option>Skin Care &amp; Facials</option>
+</select>
+
+</label>
+
+<label>
+Level
+
+<select name="Level">
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Professional</option>
+</select>
+
+</label>
+
+<label>
+Batch
+
+<select name="Batch">
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+<option>Weekend</option>
+</select>
+
+</label>
+
+<label>
+Start date
+<input name="Start date" type="date">
+</label>
+
+<label class="wide">
+Message
+<textarea name="Message"></textarea>
+</label>
+
+<div class="wide">
+<button class="btn">Register on WhatsApp</button>
+</div>
+
+</form>
+
+</section>
+
+</div>
+
+
+<!-- BOOKING PAGE -->
+
+<div class="page" id="book">
+
+<section>
+
+<h2>Reserve your visit</h2>
+
+<form data-t="Appointment request">
+
+<label>
+Name
+<input name="Name" required>
+</label>
+
+<label>
+Phone
+<input name="Phone" type="tel" required>
+</label>
+
+<label>
+Service
+
+<select name="Service" id="service" required>
+<option value="">Select a service</option>
+</select>
+
+</label>
+
+<label>
+Date
+<input name="Date" type="date" required>
+</label>
+
+<label>
+Time
+<select name="Time" id="time"></select>
+</label>
+
+<label class="wide">
+Special requests
+<textarea name="Requests"></textarea>
+</label>
+
+<div class="wide">
+<button class="btn">Send on WhatsApp</button>
+</div>
+
+</form>
+
+</section>
+
+</div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Moonstone Studio &amp; Salon</h3>
+
+<p>
+
+No: 7, Bazzar Road 2nd Lane, Mylapore, Chennai 600004
+
+<br>
+
+Monday to Saturday, 10 AM to 8 PM
+
+<br>
+
+<a href="tel:+917358282937">+91 73582 82937</a>
+
+<br>
+
+<a href="mailto:moonstonestudio42@gmail.com">
+moonstonestudio42@gmail.com
+</a>
+
+<br>
+
+<a href="https://www.instagram.com/moonstone_studio13" target="_blank">
+@moonstone_studio13
+</a>
+
+<br>
+
+<a href="https://www.instagram.com/moonstone_studio_makeup" target="_blank">
+@moonstone_studio_makeup
+</a>
+
+</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT FILES -->
+
+<script src="./config.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="./main.js"></script>
+
+<script src="./moon.js"></script>
+
+</body>
+</html>
